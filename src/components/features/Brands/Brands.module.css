@@ -1,0 +1,15 @@
+.brands {
+  margin-top: 3rem;
+  border-radius: 8px;
+  background-color: var(--lighter-gray);
+}
+
+.brands .brand {
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.brands .brand:hover {
+  box-shadow: 0 0 0 2px var(--main-color), 0 4px 20px rgba(5, 156, 7, 0.15);
+  transform: translateY(-2px);
+}

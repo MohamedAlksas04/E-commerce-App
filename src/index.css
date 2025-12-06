@@ -1,0 +1,102 @@
+:root {
+  --main-color: #059c07;
+  --main-color-hover: #048506;
+  --light-main: rgba(5, 156, 7, 0.15);
+  --dark-gray: #2c2c2c;
+  --gold: #daa520;
+  --red: #d32f2f;
+  --lighter-gray: #f5f7f6;
+  --light-gray: #757575;
+  --focus-ring: rgba(5, 156, 7, 0.25);
+}
+
+body {
+  color: #333;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body {
+  color: var(--dark-gray);
+}
+
+*:focus {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--main-color);
+  outline-offset: 2px;
+}
+
+button,
+input,
+textarea {
+  border: none;
+  background-color: transparent;
+}
+
+.form-control:focus,
+button:focus-visible {
+  box-shadow: 0 0 0 0.25rem var(--focus-ring) !important;
+  border-color: var(--main-color) !important;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+button svg {
+  font-size: 1.2rem;
+}
+
+.objectFit-cover {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.main-color {
+  color: var(--main-color);
+}
+
+.main-bg {
+  background-color: var(--main-color);
+}
+
+.breadcrumb-item {
+  transition: 0.3s;
+}
+
+.breadcrumb-item:hover {
+  color: var(--main-color);
+}
+
+.pagination {
+  --bs-pagination-active-bg: var(--main-color);
+  --bs-pagination-active-border-color: var(--main-color);
+  --bs-pagination-active-color: #fff;
+  --bs-pagination-hover-color: var(--main-color);
+  --bs-pagination-color: var(--dark-gray);
+}
+
+::selection {
+  background-color: #009600;
+  color: #fff;
+}

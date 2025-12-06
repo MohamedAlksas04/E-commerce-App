@@ -1,0 +1,55 @@
+header {
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+:global(.active) {
+  color: var(--main-color) !important;
+  font-weight: 500;
+}
+
+.socials {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.socials a svg {
+  color: var(--dark-gray);
+  font-size: 1.25rem;
+}
+
+.socials a:hover svg {
+  color: var(--main-color);
+}
+
+.cartButton {
+  position: relative;
+}
+
+.cartButton svg {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.cartButton::after {
+  position: absolute;
+  content: attr(data-cart-items);
+  top: 0;
+  right: 0;
+  transform: translate(30%, -30%);
+  padding: 0.25rem;
+  border-radius: 4px;
+  line-height: 1;
+  background-color: var(--main-color);
+  color: #fff;
+  font-size: calc(0.8rem + 0.1vw);
+  font-weight: 600;
+  min-width: 1.25rem;
+  text-align: center;
+}
